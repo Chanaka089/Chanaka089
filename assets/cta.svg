@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" fill="none" role="img" aria-label="Have a Shopify project in mind? Free shop analysis — hello@chanakalahiru.com">
+<title>Have a Shopify project in mind? Free shop analysis — hello@chanakalahiru.com</title>
+<defs><clipPath id="clipc"><rect width="1200" height="250" rx="26"/></clipPath><radialGradient id="glowc" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#95BF47" stop-opacity="0.28"/><stop offset="1" stop-color="#95BF47" stop-opacity="0"/></radialGradient><linearGradient id="btn" x1="0" x2="1"><stop offset="0" stop-color="#95BF47"/><stop offset="1" stop-color="#D4F28B"/></linearGradient></defs>
+<style>
+text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.75}100%{transform:scale(3.2);opacity:0}}
+.drift{animation:drift 14s ease-in-out infinite alternate}@keyframes drift{from{transform:translate(0,0)}to{transform:translate(70px,26px)}}.shine{animation:shine 2.8s ease-in-out 1.2s infinite}@keyframes shine{0%,100%{opacity:1}50%{opacity:.82}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<g clip-path="url(#clipc)"><rect width="1200" height="250" fill="#050607"/><circle class="drift" cx="600" cy="250" r="520" fill="url(#glowc)"/></g><rect x=".5" y=".5" width="1199" height="249" rx="26" stroke="#1B241D"/><text class="up" style="animation-delay:.05s" x="600" y="64" font-size="12.5" font-weight="700" letter-spacing="3" fill="#95BF47" text-anchor="middle">FREE SHOP ANALYSIS</text><text class="up" style="animation-delay:.12s" x="600" y="112" font-size="40" font-weight="800" letter-spacing="-1" fill="#F2F5EF" text-anchor="middle">Have a Shopify project in mind?</text><text class="up" style="animation-delay:.2s" x="600" y="146" font-size="17" fill="#8C978E" text-anchor="middle">Send me your store — you get a Loom walkthrough of quick wins within 48 hours. No strings attached.</text><g class="up" style="animation-delay:.3s"><rect class="shine" x="450.0" y="172" width="300" height="50" rx="25" fill="url(#btn)"/><text x="600" y="203" font-size="16.5" font-weight="750" fill="#050607" text-anchor="middle">hello@chanakalahiru.com  →</text></g>
+</svg>

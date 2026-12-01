@@ -1,138 +1,100 @@
-<h1 align="center" color="#fff"> Chanaka Lahiru </h1>
-<h3 align="center">Senior Shopify Developer | Shopify Apps & Theme Development | 7+ Years in E-Commerce</h3>
+<a href="https://chanakalahiru.com">
+  <img src="./assets/header.svg" width="100%" alt="Chanaka Lahiru — Senior Shopify Plus Developer and Shopify Partner" />
+</a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=95BF47&center=true&vCenter=true&width=650&lines=Shopify+Theme+Development;Shopify+App+Development;Shopify+Plus+%26+Headless+Commerce;Conversion+Rate+Optimization+(CRO);Building+High-Converting+E-Commerce+Stores" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://dev-chana.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/chanaka-lahiru" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:chanakalahirusampath089@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Chanaka089&label=Profile%20Views&color=95BF47&style=for-the-badge" alt="profile views" />
+  <a href="https://chanakalahiru.com"><img src="https://img.shields.io/badge/chanakalahiru.com-050607?style=for-the-badge&logo=googlechrome&logoColor=95BF47" alt="Website" /></a>
+  <a href="mailto:hello@chanakalahiru.com"><img src="https://img.shields.io/badge/hello@chanakalahiru.com-050607?style=for-the-badge&logo=gmail&logoColor=95BF47" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/chanaka-lahiru"><img src="https://img.shields.io/badge/LinkedIn-050607?style=for-the-badge&logo=linkedin&logoColor=95BF47" alt="LinkedIn" /></a>
+  <a href="https://wa.me/94784680379"><img src="https://img.shields.io/badge/WhatsApp-050607?style=for-the-badge&logo=whatsapp&logoColor=95BF47" alt="WhatsApp" /></a>
+  <a href="https://chanakalahiru.com/chanaka-lahiru-cv.pdf"><img src="https://img.shields.io/badge/Download_CV-95BF47?style=for-the-badge&logoColor=050607" alt="Download CV" /></a>
 </p>
 
 <br/>
 
-### 👋 About Me
+<img src="./assets/stats.svg" width="100%" alt="8+ years on Shopify, 179+ Shopify projects, 91+ Shopify Plus builds, 98% client satisfaction" />
 
-- 🛍️ **Senior Shopify Developer** with **7+ years** of hands-on e-commerce development experience
-- 🏢 Currently building e-commerce experiences at **A&S Group Holdings** (Australia) and freelancing worldwide via **PeoplePerHour**
-- 🚀 I design, build & optimize **Shopify themes, custom Shopify apps, and Shopify Plus / headless storefronts**
-- 📈 CRO specialist — average **+42% conversion** and **+65% revenue growth** delivered across 50+ stores
-- 🌍 Trusted by **50+ clients globally**, **100+ projects** delivered, **98% client satisfaction**
-- 🌱 Always leveling up — currently exploring headless commerce and modern JS frameworks
-- 💬 Ask me about Shopify Liquid, Shopify APIs, theme architecture, app development or store performance
-- 📫 Reach me at **chanakalahirusampath089@gmail.com**
+<br/><br/>
 
-<br/>
+## &nbsp;About me
 
-### 🛠️ What I Build
+I'm a **Senior Shopify Plus developer and Shopify Partner** from Colombo, Sri Lanka, working remotely with brands worldwide. I build custom themes, Shopify Functions, checkout extensions, custom apps and headless storefronts, and I care about the numbers that matter to merchants: **speed, conversion and revenue**.
 
-<table align="center">
-<tr>
-<td align="center" width="33%"><b>Shopify Theme Development</b><br/>Pixel-perfect, fast, conversion-focused themes built with Liquid, JS & modern tooling</td>
-<td align="center" width="33%"><b>Custom Shopify Apps</b><br/>Custom functionality & third-party integrations tailored to business needs</td>
-<td align="center" width="33%"><b>Shopify Plus & Migrations</b><br/>Enterprise-grade solutions & seamless platform migrations with zero data loss</td>
-</tr>
-<tr>
-<td align="center" width="33%"><b>Headless Commerce</b><br/>Storefronts powered by the Shopify Storefront API & modern frameworks</td>
-<td align="center" width="33%"><b>CRO & Performance</b><br/>A/B testing, heat-mapping & Core Web Vitals optimization</td>
-<td align="center" width="33%"><b>E-Commerce SEO</b><br/>Search-optimized stores that drive organic growth</td>
-</tr>
-</table>
+```ts
+const chanaka = {
+  role:       "Senior Shopify Plus Developer · Shopify Partner",
+  currently:  ["DigiDirect (AU)", "i4T Labs", "Quadexa", "A & S Group Holdings (AU)"],
+  speciality: ["Liquid & OS 2.0", "Shopify Functions", "Checkout Extensibility", "Hydrogen", "Custom Apps"],
+  results:    { avgConversionLift: "+42%", pageSpeed: "97/100", customFeaturesBuilt: "200+" },
+  responds:   "within 24 hours",
+  timezone:   "GMT+5:30 · overlaps AU & EU business hours",
+};
+```
 
 <br/>
 
-### 💻 Tech Stack
+## &nbsp;What I do
 
-**E-Commerce**
+<img src="./assets/services.svg" width="100%" alt="Theme Development, Shopify Plus, Custom Apps, Functions & Checkout, Headless Commerce, Speed & CRO, Store Migration, E-commerce SEO" />
 
-![Shopify](https://img.shields.io/badge/Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
-![Shopify Plus](https://img.shields.io/badge/Shopify_Plus-5A31F4?style=for-the-badge&logo=shopify&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+<br/><br/>
 
-**Languages & Frameworks**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Styling**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-
-**APIs & Tooling**
-
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-
-**Marketing & Growth**
-
-![Klaviyo](https://img.shields.io/badge/Klaviyo-000000?style=for-the-badge&logo=klaviyo&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
-
-<br/>
-
-### 📊 GitHub Stats
+## &nbsp;Featured work
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chanaka089&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Chanaka's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chanaka089&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <a href="https://tastebuds.com.au"><img src="./assets/project-tastebuds.svg" width="49%" alt="Tastebuds Gifts — Shopify Plus" /></a>
+  <a href="https://hampersgalore.com.au"><img src="./assets/project-hampers-galore.svg" width="49%" alt="Hampers Galore — Shopify Plus" /></a>
+</p>
+<p align="center">
+  <a href="https://babygiftsaustralia.com.au"><img src="./assets/project-baby-gifts.svg" width="49%" alt="Baby Gifts Australia — Shopify" /></a>
+  <a href="https://cmsfamoustoys.ca"><img src="./assets/project-famous-toys.svg" width="49%" alt="Famous Toys — Shopify Plus B2B" /></a>
+</p>
+<p align="center">
+  <a href="https://healthyhampers.com.au"><img src="./assets/project-healthy-hampers.svg" width="49%" alt="Healthy Hampers — Shopify Plus" /></a>
+  <a href="https://graficona.com"><img src="./assets/project-graficona.svg" width="49%" alt="Graficona — Shopify" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Chanaka089&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://chanakalahiru.com/projects"><b>See all 17 live projects on chanakalahiru.com →</b></a>
 </p>
 
+<img src="./assets/clients.svg" width="100%" alt="Trusted by Tastebuds, Hampers Galore, DigiDirect, Famous Toys, Baby Gifts Australia and more" />
+
+<br/><br/>
+
+## &nbsp;Experience
+
+<img src="./assets/experience.svg" width="100%" alt="Experience: DigiDirect, i4T Labs, Quadexa, A & S Group Holdings, PeoplePerHour" />
+
+<br/><br/>
+
+## &nbsp;Tech stack
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Chanaka089&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophy" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,remix,nextjs,nodejs,graphql,tailwind,sass,html,css,vite,webpack,jest,git,github,vercel,wordpress,figma&perline=10" alt="Tech icons" />
 </p>
+
+<img src="./assets/stack.svg" width="100%" alt="Shopify, frontend, backend, tooling and growth stack" />
+
+<br/><br/>
+
+## &nbsp;How I work
+
+| Step | What happens | Engagement models |
+|:--|:--|:--|
+| **01 · Discovery & strategy** | Goals, audit, scope | **Fixed scope**: a defined build or feature |
+| **02 · Design & wireframes** | UX built around conversion | **Monthly care**: maintenance and improvements |
+| **03 · Development** | Clean, modular, Git-versioned code | **Dedicated developer**: part of your team |
+| **04 · Testing & speed** | QA, Core Web Vitals, cross-device | **Consulting**: architecture and code reviews |
+| **05 · Launch & training** | Smooth go-live and team handover | |
+| **06 · Ongoing support** | Monitoring, fixes, new features | |
 
 <br/>
 
-### 🐍 Contribution Snake
+<a href="https://chanakalahiru.com/contact">
+  <img src="./assets/cta.svg" width="100%" alt="Have a Shopify project in mind? Free shop analysis within 48 hours — hello@chanakalahiru.com" />
+</a>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Chanaka089/Chanaka089/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
+  <img src="https://komarev.com/ghpvc/?username=Chanaka089&label=profile%20views&color=95BF47&style=flat-square" alt="Profile views" />
 </p>
-
-<br/>
-
-### 🏆 Impact & Featured Work
-
-<p align="center"><b>100+ projects delivered · 50+ Shopify stores built · Trusted by 50+ global clients · 98% client satisfaction</b></p>
-
-- **TasteBuds Gifts (AU)** — Shopify redesign for premium chocolate bouquets & gift hampers — **+42% conversion, +65% revenue**
-- **Hampers Galore (AU)** — Shopify Plus build for a top-ranking gift hamper brand — **+45% conversion, +72% revenue**
-- **Graficona** — Shopify store for a global football-kit posters collection — **+38% conversion, +57% revenue**
-
-See more on my [portfolio →](https://dev-chana.vercel.app)
-
-<br/>
-
-### 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/chanaka-lahiru" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://dev-chana.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-95BF47?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:chanakalahirusampath089@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center"><i>Open to Shopify projects — theme builds, custom apps, Plus migrations & store optimization.</i></p>
-
