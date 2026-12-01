@@ -140,7 +140,7 @@ def render(total, weeks, years):
     # stat tiles
     stats = [("CURRENT STREAK", f"{current} day{'s' if current != 1 else ''}"),
              ("LONGEST STREAK", f"{longest} day{'s' if longest != 1 else ''}"),
-             ("ACTIVE DAYS", f"{active} / {len(days)}"),
+             ("ALL-TIME", f"{sum(years.values()):,} contributions"),
              ("BEST DAY", best_txt)]
     tw = (gridw + 30 - 3 * 14) / 4
     sy = y0 + 7*(cell+gap) + 30
