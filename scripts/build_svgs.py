@@ -34,50 +34,51 @@ STATS = [
     ("98%", "CLIENTS", "Satisfaction rate"),
 ]
 
+# Expertise cards (no client or employer names). "url" is where the card links in README.
 PROJECTS = [
-    dict(slug="tastebuds", name="Tastebuds Gifts", url="tastebuds.com.au",
-         cat="EDIBLE GIFTS · AUSTRALIA", platform="Shopify Plus", accent="#F4A259",
-         desc=["High-volume edible gifting store with nationwide",
-               "delivery and personalised options. Award winner 2025."],
-         pills=["+42% conversion", "+65% revenue"]),
-    dict(slug="hampers-galore", name="Hampers Galore", url="hampersgalore.com.au",
-         cat="GIFT HAMPERS · AUSTRALIA", platform="Shopify Plus", accent=GREEN,
-         desc=["Curated hamper ranges, a custom gift finder and",
-               "an image-led catalogue with next-day delivery."],
-         pills=["+45% conversion", "+72% revenue"]),
-    dict(slug="baby-gifts", name="Baby Gifts Australia", url="babygiftsaustralia.com.au",
-         cat="BABY GIFTS · AUSTRALIA", platform="Shopify · Dawn", accent="#F2A7C3",
-         desc=["Performance-first Dawn rebuild with merchant-",
-               "customisable sections and a Git-based workflow."],
-         pills=["+39% conversion", "+58% revenue"]),
-    dict(slug="famous-toys", name="Famous Toys", url="cmsfamoustoys.ca",
-         cat="WHOLESALE TOYS · CANADA", platform="Shopify Plus B2B", accent="#6FA8FF",
-         desc=["B2B-only wholesale store where trade buyers browse",
-               "brands and in-stock ranges at trade pricing."],
-         pills=["B2B Commerce", "Trade pricing"]),
-    dict(slug="healthy-hampers", name="Healthy Hampers", url="healthyhampers.com.au",
-         cat="WELLNESS GIFTING · AUSTRALIA", platform="Shopify Plus", accent="#7FD1C7",
-         desc=["Dietary-led gifting: vegan, keto and gluten-free",
-               "hampers with next-day delivery."],
-         pills=["+36% conversion", "+51% revenue"]),
-    dict(slug="graficona", name="Graficona", url="graficona.com",
-         cat="FOOTBALL ART · WORLDWIDE", platform="Shopify", accent="#E86A5D",
-         desc=["Retro football prints celebrating players, teams",
-               "and iconic moments, shipped worldwide."],
-         pills=["+38% conversion", "+57% revenue"]),
+    dict(slug="speed", name="Speed & Core Web Vitals", url="LCP · CLS · INP · Liquid profiling",
+         cat="PERFORMANCE", platform="Lighthouse · CrUX", accent="#7FD1C7",
+         desc=["Lean Liquid, critical CSS, deferred apps and image",
+               "pipelines that make stores feel instant on mobile."],
+         pills=["97/100 PageSpeed", "65% faster pages"]),
+    dict(slug="cro", name="Conversion Optimisation", url="UX · A/B tests · analytics",
+         cat="CRO", platform="GA4 · Heatmaps", accent="#F4A259",
+         desc=["Data-led PDP, cart and checkout improvements",
+               "that turn existing traffic into more revenue."],
+         pills=["+42% avg conversion", "+38% repeat buyers"]),
+    dict(slug="plus-b2b", name="Shopify Plus & B2B", url="Markets · Launchpad · Flow · B2B",
+         cat="ENTERPRISE", platform="Shopify Plus", accent=GREEN,
+         desc=["Multi-market, multi-currency and wholesale stores",
+               "built to handle high-traffic sale events."],
+         pills=["91+ Plus builds", "B2B & Markets"]),
+    dict(slug="functions", name="Functions & Checkout", url="Rust · JavaScript · Checkout UI",
+         cat="EXTENSIBILITY", platform="Shopify Functions", accent="#C9A0F2",
+         desc=["Custom discount, delivery and payment logic plus",
+               "branded checkout extensions, upgrade-safe."],
+         pills=["Discount logic", "Checkout UI"]),
+    dict(slug="apps", name="Custom Apps & Integrations", url="Remix · Node.js · GraphQL · Webhooks",
+         cat="APPS", platform="Admin API", accent="#6FA8FF",
+         desc=["Private and public apps that connect Shopify to",
+               "ERPs, 3PLs, CRMs and marketing platforms."],
+         pills=["200+ custom features", "49+ integrations"]),
+    dict(slug="headless", name="Headless & Hydrogen", url="Hydrogen · Next.js · Storefront API",
+         cat="HEADLESS", platform="Oxygen · Vercel", accent="#E86A5D",
+         desc=["Fast, content-rich storefronts on the Storefront API",
+               "with a CMS, when a theme is not enough."],
+         pills=["Hydrogen", "Storefront API"]),
 ]
 
 EXPERIENCE = [
-    ("2026 — NOW", True, "Senior Shopify Plus Full-Stack Developer", "DigiDirect · Australia",
+    ("2026 — NOW", True, "Senior Shopify Plus Full-Stack Developer", "Enterprise retailer · Australia",
      "Custom apps, Plus solutions for high-traffic sale events, checkout & Flow automations"),
-    ("2026 — NOW", True, "Senior Shopify Plus Developer", "i4T Labs",
+    ("2026 — NOW", True, "Senior Shopify Plus Developer", "Product & app studio",
      "Node.js & React apps and headless commerce on Shopify Plus APIs"),
-    ("2025 — NOW", True, "Senior Shopify Development Consultant", "Quadexa",
+    ("2025 — NOW", True, "Senior Shopify Development Consultant", "E-commerce consultancy",
      "Multi-currency & multi-language stores, Storefront API integrations, modular app architecture"),
-    ("2023 — NOW", True, "Shopify Developer", "A & S Group Holdings · Australia",
-     "Builds and rebuilds across the group's stores; mentoring and leading the dev team"),
-    ("2016 — 2023", False, "Senior Shopify Developer (Freelance)", "PeoplePerHour",
-     "Shopify builds, fixes and integrations for international clients"),
+    ("2023 — NOW", True, "Shopify Developer & Team Lead", "Multi-brand e-commerce group · Australia",
+     "Builds and rebuilds across a portfolio of stores; mentoring and leading the dev team"),
+    ("2016 — 2023", False, "Senior Shopify Developer (Freelance)", "International clients",
+     "Shopify builds, fixes and integrations for brands worldwide"),
 ]
 
 SERVICES = [
@@ -100,14 +101,13 @@ STACK = [
     ("BACKEND & APIS", "#7FD1C7", ["Node.js", "GraphQL Admin API", "Storefront API",
                                    "REST APIs", "Webhooks"]),
     ("TOOLING", "#C9A0F2", ["Git", "GitHub", "Theme Check", "Jest", "Webpack", "Storybook", "Vercel"]),
-    ("GROWTH & OPS", "#F4A259", ["Klaviyo", "GA4", "Meta Pixel & CAPI", "Google Ads",
-                                 "Algolia", "NetSuite", "Gorgias"]),
+    ("GROWTH", "#F4A259", ["Klaviyo", "GA4", "Meta Pixel & CAPI", "Google Ads", "SEO", "CRO"]),
 ]
 
-CLIENTS = ["Tastebuds", "Hampers Galore", "DigiDirect", "Famous Toys", "Baby Gifts Australia",
-           "Gift Hampers Melbourne", "Healthy Hampers", "Marmalade Lion", "Graficona",
-           "Pet Bites", "Amazing Brands", "Healthy Essentials", "Elite Cricket Centre",
-           "Ash Cricket Coaching", "Gift Finder Australia", "Gift Basket Australia"]
+# Marquee: platforms integrated (tools, not clients)
+CLIENTS = ["Shopify Flow", "Klaviyo", "Omnisend", "Attentive", "Gorgias", "Zendesk", "NetSuite",
+           "ShipStation", "Shop Pay", "PayPal", "Klarna", "Google Analytics 4", "Meta CAPI",
+           "TikTok", "Triple Whale", "Algolia", "Bloomreach", "Sanity", "Contentful"]
 
 # ---------------------------------------------------------------- helpers
 # Entrance animations hide content until they play, so they are used only in the
@@ -262,7 +262,7 @@ def project(p, idx):
     # arrow
     body += (f'<g class="up" style="animation-delay:.1s"><circle cx="554" cy="48" r="20" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".12"/>'
              f'<path d="M548 54l12-12M550 42h10v10" stroke="{TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>')
-    body += f'<text class="up" style="animation-delay:.15s" x="32" y="100" font-size="36" font-weight="800" letter-spacing="-.8" fill="{TEXT}">{e(p["name"])}</text>'
+    body += f'<text class="up" style="animation-delay:.15s" x="32" y="100" font-size="32" font-weight="800" letter-spacing="-.7" fill="{TEXT}">{e(p["name"])}</text>'
     body += f'<text class="mono up" style="animation-delay:.2s" x="34" y="128" font-size="14" fill="{DIM}">{e(p["url"])}</text>'
     for i, l in enumerate(p["desc"]):
         body += f'<text class="up" style="animation-delay:.25s" x="34" y="{170 + i*24}" font-size="16" fill="{MUTED}">{e(l)}</text>'
@@ -376,12 +376,12 @@ def clients():
         for cx, n in slots:
             row += f'<text x="{cx+off:.0f}" y="88" font-size="{size}" font-weight="650" fill="{TEXT}" fill-opacity=".85" text-anchor="middle">{e(n)}</text>'
     body = (f'<g clip-path="url(#cc)"><rect width="{W}" height="{H}" fill="{BG}"/>'
-            f'<text x="600" y="38" font-size="12" font-weight="700" letter-spacing="3" fill="{DIM}" text-anchor="middle">TRUSTED BY BRANDS ACROSS AUSTRALIA, CANADA &amp; WORLDWIDE</text>'
+            f'<text x="600" y="38" font-size="12" font-weight="700" letter-spacing="3" fill="{DIM}" text-anchor="middle">49+ APPS &amp; PLATFORMS INTEGRATED</text>'
             f'<g class="marq">{row}</g>'
             f'<rect width="{W}" height="{H}" fill="url(#edge)"/></g>'
             f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="22" stroke="{LINE}"/>')
     style = f".marq{{animation:marq 60s linear infinite}}@keyframes marq{{from{{transform:translateX(0)}}to{{transform:translateX(-{L}px)}}}}"
-    return svg(W, H, body, style, defs, "Clients: " + ", ".join(CLIENTS))
+    return svg(W, H, body, style, defs, "Integrations: " + ", ".join(CLIENTS))
 
 # ---------------------------------------------------------------- CTA
 
@@ -405,13 +405,12 @@ files = {
     "header.svg": header(),
     "stats.svg": stats(),
     "experience.svg": experience(),
-    "services.svg": services(),
     "stack.svg": stack(),
-    "clients.svg": clients(),
+    "integrations.svg": clients(),
     "cta.svg": cta(),
 }
 for i, p in enumerate(PROJECTS):
-    files[f"project-{p['slug']}.svg"] = project(p, i)
+    files[f"card-{p['slug']}.svg"] = project(p, i)
 
 for name, content in files.items():
     (OUT / name).write_text(content, encoding="utf-8")

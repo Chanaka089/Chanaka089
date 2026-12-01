@@ -23,7 +23,7 @@ I'm a **Senior Shopify Plus developer and Shopify Partner** from Colombo, Sri La
 ```ts
 const chanaka = {
   role:       "Senior Shopify Plus Developer · Shopify Partner",
-  currently:  ["DigiDirect (AU)", "i4T Labs", "Quadexa", "A & S Group Holdings (AU)"],
+  workingWith:["Enterprise Shopify Plus retailers", "E-commerce groups", "Agencies & studios"],
   speciality: ["Liquid & OS 2.0", "Shopify Functions", "Checkout Extensibility", "Hydrogen", "Custom Apps"],
   results:    { avgConversionLift: "+42%", pageSpeed: "97/100", customFeaturesBuilt: "200+" },
   responds:   "within 24 hours",
@@ -33,38 +33,36 @@ const chanaka = {
 
 <br/>
 
-## &nbsp;What I do
+## &nbsp;What I do best
 
-<img src="./assets/services.svg" width="100%" alt="Theme Development, Shopify Plus, Custom Apps, Functions & Checkout, Headless Commerce, Speed & CRO, Store Migration, E-commerce SEO" />
+<p align="center">
+  <a href="https://chanakalahiru.com/services#performance-optimization"><img src="./assets/card-speed.svg" width="49%" alt="Speed & Core Web Vitals" /></a>
+  <a href="https://chanakalahiru.com/services#conversion-optimization"><img src="./assets/card-cro.svg" width="49%" alt="Conversion optimisation" /></a>
+</p>
+<p align="center">
+  <a href="https://chanakalahiru.com/services#shopify-plus"><img src="./assets/card-plus-b2b.svg" width="49%" alt="Shopify Plus & B2B" /></a>
+  <a href="https://chanakalahiru.com/services#custom-functions"><img src="./assets/card-functions.svg" width="49%" alt="Shopify Functions & Checkout" /></a>
+</p>
+<p align="center">
+  <a href="https://chanakalahiru.com/services#app-integration"><img src="./assets/card-apps.svg" width="49%" alt="Custom apps & integrations" /></a>
+  <a href="https://chanakalahiru.com/services#shopify-development"><img src="./assets/card-headless.svg" width="49%" alt="Headless & Hydrogen" /></a>
+</p>
+
+<img src="./assets/integrations.svg" width="100%" alt="49+ apps and platforms integrated: Shopify Flow, Klaviyo, NetSuite, Algolia and more" />
 
 <br/><br/>
 
-## &nbsp;Featured work
+## &nbsp;Contribution activity
 
-<p align="center">
-  <a href="https://tastebuds.com.au"><img src="./assets/project-tastebuds.svg" width="49%" alt="Tastebuds Gifts — Shopify Plus" /></a>
-  <a href="https://hampersgalore.com.au"><img src="./assets/project-hampers-galore.svg" width="49%" alt="Hampers Galore — Shopify Plus" /></a>
-</p>
-<p align="center">
-  <a href="https://babygiftsaustralia.com.au"><img src="./assets/project-baby-gifts.svg" width="49%" alt="Baby Gifts Australia — Shopify" /></a>
-  <a href="https://cmsfamoustoys.ca"><img src="./assets/project-famous-toys.svg" width="49%" alt="Famous Toys — Shopify Plus B2B" /></a>
-</p>
-<p align="center">
-  <a href="https://healthyhampers.com.au"><img src="./assets/project-healthy-hampers.svg" width="49%" alt="Healthy Hampers — Shopify Plus" /></a>
-  <a href="https://graficona.com"><img src="./assets/project-graficona.svg" width="49%" alt="Graficona — Shopify" /></a>
-</p>
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution calendar" />
 
-<p align="center">
-  <a href="https://chanakalahiru.com/projects"><b>See all 17 live projects on chanakalahiru.com →</b></a>
-</p>
-
-<img src="./assets/clients.svg" width="100%" alt="Trusted by Tastebuds, Hampers Galore, DigiDirect, Famous Toys, Baby Gifts Australia and more" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chanaka089&bg_color=050607&color=8C978E&line=95BF47&point=D4F28B&area=true&area_color=95BF47&title_color=F2F5EF&hide_border=true&radius=16&custom_title=Daily%20contributions" width="100%" alt="Contribution graph" />
 
 <br/><br/>
 
 ## &nbsp;Experience
 
-<img src="./assets/experience.svg" width="100%" alt="Experience: DigiDirect, i4T Labs, Quadexa, A & S Group Holdings, PeoplePerHour" />
+<img src="./assets/experience.svg" width="100%" alt="Experience timeline, 2016 to now" />
 
 <br/><br/>
 
