@@ -37,11 +37,6 @@ STATS = [
 # Service cards (no client or employer names). Order = order in README.
 # "platform" is shown bottom-right (typical timeline); "anchor" is the link on chanakalahiru.com/services
 PROJECTS = [
-    dict(slug="development", anchor="shopify-development", name="Shopify Store Builds",
-         url="Online Store 2.0 · Metafields · Markets", cat="DEVELOPMENT", platform="4–10 weeks", accent=GREEN,
-         desc=["End-to-end builds from UX to launch, with editable",
-               "sections so your team runs the store without a dev."],
-         pills=["Custom OS 2.0 theme", "30-day support"]),
     dict(slug="architecture", anchor="solutions-architecture", name="Solutions Architecture",
          url="ERP · PIM · OMS · 3PL · Metaobjects", cat="CONSULTING", platform="1–3 weeks", accent="#C9A0F2",
          desc=["Platform fit, system design and integration plans",
@@ -77,6 +72,11 @@ PROJECTS = [
          desc=["Trade storefronts with catalogues, volume pricing,",
                "quick order and ERP inventory sync."],
          pills=["Price lists", "Quick order"]),
+    dict(slug="development", anchor="shopify-development", name="Shopify Store Builds",
+         url="Online Store 2.0 · Metafields · Markets", cat="DEVELOPMENT", platform="4–10 weeks", accent=GREEN,
+         desc=["End-to-end builds from UX to launch, with editable",
+               "sections so your team runs the store without a dev."],
+         pills=["Custom OS 2.0 theme", "30-day support"]),
     dict(slug="speed", anchor="performance-optimization", name="Speed & Core Web Vitals",
          url="LCP · CLS · INP · Liquid profiling", cat="PERFORMANCE", platform="1–3 weeks", accent="#7FD1C7",
          desc=["Lean Liquid, script and app clean-up and image",

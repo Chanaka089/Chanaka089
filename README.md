@@ -36,20 +36,20 @@ const chanaka = {
 ## &nbsp;What I do best
 
 <p align="center">
-  <a href="https://chanakalahiru.com/services#shopify-development"><img src="./assets/card-development.svg" width="49%" alt="Shopify Store Builds" /></a>
   <a href="https://chanakalahiru.com/services#solutions-architecture"><img src="./assets/card-architecture.svg" width="49%" alt="Solutions Architecture" /></a>
-</p>
-<p align="center">
   <a href="https://chanakalahiru.com/services#shopify-plus"><img src="./assets/card-plus.svg" width="49%" alt="Shopify Plus & Enterprise" /></a>
+</p>
+<p align="center">
   <a href="https://chanakalahiru.com/services#store-migration"><img src="./assets/card-migration.svg" width="49%" alt="Store Migration" /></a>
-</p>
-<p align="center">
   <a href="https://chanakalahiru.com/services#custom-functions"><img src="./assets/card-functions.svg" width="49%" alt="Functions & Checkout" /></a>
-  <a href="https://chanakalahiru.com/services#app-integration"><img src="./assets/card-apps.svg" width="49%" alt="Custom Apps & Integrations" /></a>
 </p>
 <p align="center">
+  <a href="https://chanakalahiru.com/services#app-integration"><img src="./assets/card-apps.svg" width="49%" alt="Custom Apps & Integrations" /></a>
   <a href="https://chanakalahiru.com/services#headless-commerce"><img src="./assets/card-headless.svg" width="49%" alt="Headless & Hydrogen" /></a>
+</p>
+<p align="center">
   <a href="https://chanakalahiru.com/services#b2b-commerce"><img src="./assets/card-b2b.svg" width="49%" alt="B2B & Wholesale" /></a>
+  <a href="https://chanakalahiru.com/services#shopify-development"><img src="./assets/card-development.svg" width="49%" alt="Shopify Store Builds" /></a>
 </p>
 <p align="center">
   <a href="https://chanakalahiru.com/services#performance-optimization"><img src="./assets/card-speed.svg" width="49%" alt="Speed & Core Web Vitals" /></a>
