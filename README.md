@@ -36,27 +36,33 @@ const chanaka = {
 ## &nbsp;What I do best
 
 <p align="center">
+  <a href="https://chanakalahiru.com/services#shopify-development"><img src="./assets/card-development.svg" width="49%" alt="Shopify Store Builds" /></a>
+  <a href="https://chanakalahiru.com/services#solutions-architecture"><img src="./assets/card-architecture.svg" width="49%" alt="Solutions Architecture" /></a>
+</p>
+<p align="center">
+  <a href="https://chanakalahiru.com/services#shopify-plus"><img src="./assets/card-plus.svg" width="49%" alt="Shopify Plus & Enterprise" /></a>
+  <a href="https://chanakalahiru.com/services#store-migration"><img src="./assets/card-migration.svg" width="49%" alt="Store Migration" /></a>
+</p>
+<p align="center">
+  <a href="https://chanakalahiru.com/services#custom-functions"><img src="./assets/card-functions.svg" width="49%" alt="Functions & Checkout" /></a>
+  <a href="https://chanakalahiru.com/services#app-integration"><img src="./assets/card-apps.svg" width="49%" alt="Custom Apps & Integrations" /></a>
+</p>
+<p align="center">
+  <a href="https://chanakalahiru.com/services#headless-commerce"><img src="./assets/card-headless.svg" width="49%" alt="Headless & Hydrogen" /></a>
+  <a href="https://chanakalahiru.com/services#b2b-commerce"><img src="./assets/card-b2b.svg" width="49%" alt="B2B & Wholesale" /></a>
+</p>
+<p align="center">
   <a href="https://chanakalahiru.com/services#performance-optimization"><img src="./assets/card-speed.svg" width="49%" alt="Speed & Core Web Vitals" /></a>
-  <a href="https://chanakalahiru.com/services#conversion-optimization"><img src="./assets/card-cro.svg" width="49%" alt="Conversion optimisation" /></a>
-</p>
-<p align="center">
-  <a href="https://chanakalahiru.com/services#shopify-plus"><img src="./assets/card-plus-b2b.svg" width="49%" alt="Shopify Plus & B2B" /></a>
-  <a href="https://chanakalahiru.com/services#custom-functions"><img src="./assets/card-functions.svg" width="49%" alt="Shopify Functions & Checkout" /></a>
-</p>
-<p align="center">
-  <a href="https://chanakalahiru.com/services#app-integration"><img src="./assets/card-apps.svg" width="49%" alt="Custom apps & integrations" /></a>
-  <a href="https://chanakalahiru.com/services#shopify-development"><img src="./assets/card-headless.svg" width="49%" alt="Headless & Hydrogen" /></a>
+  <a href="https://chanakalahiru.com/services#conversion-optimization"><img src="./assets/card-cro.svg" width="49%" alt="Conversion Optimisation" /></a>
 </p>
 
 <img src="./assets/integrations.svg" width="100%" alt="49+ apps and platforms integrated: Shopify Flow, Klaviyo, NetSuite, Algolia and more" />
 
 <br/><br/>
 
-## &nbsp;Contribution activity
+## &nbsp;GitHub activity
 
-<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution calendar" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chanaka089&bg_color=050607&color=8C978E&line=95BF47&point=D4F28B&area=true&area_color=95BF47&title_color=F2F5EF&hide_border=true&radius=16&custom_title=Daily%20contributions" width="100%" alt="Contribution graph" />
+<img src="./assets/contributions.svg" width="100%" alt="Contribution calendar, updated daily from GitHub" />
 
 <br/><br/>
 
@@ -78,16 +84,13 @@ const chanaka = {
 
 ## &nbsp;How I work
 
-| Step | What happens | Engagement models |
-|:--|:--|:--|
-| **01 · Discovery & strategy** | Goals, audit, scope | **Fixed scope**: a defined build or feature |
-| **02 · Design & wireframes** | UX built around conversion | **Monthly care**: maintenance and improvements |
-| **03 · Development** | Clean, modular, Git-versioned code | **Dedicated developer**: part of your team |
-| **04 · Testing & speed** | QA, Core Web Vitals, cross-device | **Consulting**: architecture and code reviews |
-| **05 · Launch & training** | Smooth go-live and team handover | |
-| **06 · Ongoing support** | Monitoring, fixes, new features | |
+<img src="./assets/process.svg" width="100%" alt="Process: Discovery, Planning, Design, Development, Launch & Care" />
 
 <br/>
+
+<img src="./assets/engagement.svg" width="100%" alt="Engagement models: fixed-scope project, monthly care plan, dedicated developer, architecture & consulting" />
+
+<br/><br/>
 
 <a href="https://chanakalahiru.com/contact">
   <img src="./assets/cta.svg" width="100%" alt="Have a Shopify project in mind? Free shop analysis within 48 hours — hello@chanakalahiru.com" />

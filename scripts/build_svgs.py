@@ -34,38 +34,59 @@ STATS = [
     ("98%", "CLIENTS", "Satisfaction rate"),
 ]
 
-# Expertise cards (no client or employer names). "url" is where the card links in README.
+# Service cards (no client or employer names). Order = order in README.
+# "platform" is shown bottom-right (typical timeline); "anchor" is the link on chanakalahiru.com/services
 PROJECTS = [
-    dict(slug="speed", name="Speed & Core Web Vitals", url="LCP · CLS · INP · Liquid profiling",
-         cat="PERFORMANCE", platform="Lighthouse · CrUX", accent="#7FD1C7",
-         desc=["Lean Liquid, critical CSS, deferred apps and image",
-               "pipelines that make stores feel instant on mobile."],
-         pills=["97/100 PageSpeed", "65% faster pages"]),
-    dict(slug="cro", name="Conversion Optimisation", url="UX · A/B tests · analytics",
-         cat="CRO", platform="GA4 · Heatmaps", accent="#F4A259",
-         desc=["Data-led PDP, cart and checkout improvements",
-               "that turn existing traffic into more revenue."],
-         pills=["+42% avg conversion", "+38% repeat buyers"]),
-    dict(slug="plus-b2b", name="Shopify Plus & B2B", url="Markets · Launchpad · Flow · B2B",
-         cat="ENTERPRISE", platform="Shopify Plus", accent=GREEN,
-         desc=["Multi-market, multi-currency and wholesale stores",
-               "built to handle high-traffic sale events."],
-         pills=["91+ Plus builds", "B2B & Markets"]),
-    dict(slug="functions", name="Functions & Checkout", url="Rust · JavaScript · Checkout UI",
-         cat="EXTENSIBILITY", platform="Shopify Functions", accent="#C9A0F2",
-         desc=["Custom discount, delivery and payment logic plus",
-               "branded checkout extensions, upgrade-safe."],
-         pills=["Discount logic", "Checkout UI"]),
-    dict(slug="apps", name="Custom Apps & Integrations", url="Remix · Node.js · GraphQL · Webhooks",
-         cat="APPS", platform="Admin API", accent="#6FA8FF",
-         desc=["Private and public apps that connect Shopify to",
-               "ERPs, 3PLs, CRMs and marketing platforms."],
+    dict(slug="development", anchor="shopify-development", name="Shopify Store Builds",
+         url="Online Store 2.0 · Metafields · Markets", cat="DEVELOPMENT", platform="4–10 weeks", accent=GREEN,
+         desc=["End-to-end builds from UX to launch, with editable",
+               "sections so your team runs the store without a dev."],
+         pills=["Custom OS 2.0 theme", "30-day support"]),
+    dict(slug="architecture", anchor="solutions-architecture", name="Solutions Architecture",
+         url="ERP · PIM · OMS · 3PL · Metaobjects", cat="CONSULTING", platform="1–3 weeks", accent="#C9A0F2",
+         desc=["Platform fit, system design and integration plans",
+               "before a line of code is written."],
+         pills=["Architecture doc", "Roadmap & estimates"]),
+    dict(slug="plus", anchor="shopify-plus", name="Shopify Plus & Enterprise",
+         url="Checkout · Flow · Launchpad · Markets", cat="ENTERPRISE", platform="3–8 weeks", accent="#D4F28B",
+         desc=["High-volume architecture, expansion stores, checkout",
+               "control and peak-event readiness."],
+         pills=["91+ Plus builds", "Peak-event runbook"]),
+    dict(slug="migration", anchor="store-migration", name="Store Migration",
+         url="WooCommerce · Magento · BigCommerce · Wix", cat="REPLATFORM", platform="3–8 weeks", accent="#6FA8FF",
+         desc=["Products, customers, orders and reviews moved over,",
+               "with URL mapping and 301s to protect rankings."],
+         pills=["Redirect map", "Delta sync cut-over"]),
+    dict(slug="functions", anchor="custom-functions", name="Functions & Checkout",
+         url="Rust · JavaScript · Checkout UI", cat="EXTENSIBILITY", platform="1–4 weeks", accent="#C9A0F2",
+         desc=["Custom discount, validation, delivery and payment",
+               "logic plus branded checkout extensions."],
+         pills=["Discounts & bundles", "Scripts → Functions"]),
+    dict(slug="apps", anchor="app-integration", name="Custom Apps & Integrations",
+         url="Remix · Node.js · GraphQL · Webhooks", cat="APPS", platform="3–12 weeks", accent="#6FA8FF",
+         desc=["Embedded public and private apps that connect",
+               "Shopify to ERPs, 3PLs, CRMs and marketing tools."],
          pills=["200+ custom features", "49+ integrations"]),
-    dict(slug="headless", name="Headless & Hydrogen", url="Hydrogen · Next.js · Storefront API",
-         cat="HEADLESS", platform="Oxygen · Vercel", accent="#E86A5D",
+    dict(slug="headless", anchor="headless-commerce", name="Headless & Hydrogen",
+         url="Hydrogen · Next.js · Storefront API", cat="HEADLESS", platform="6–14 weeks", accent="#E86A5D",
          desc=["Fast, content-rich storefronts on the Storefront API",
-               "with a CMS, when a theme is not enough."],
-         pills=["Hydrogen", "Storefront API"]),
+               "with Sanity or Contentful, when a theme isn't enough."],
+         pills=["Hydrogen", "Headless CMS"]),
+    dict(slug="b2b", anchor="b2b-commerce", name="B2B & Wholesale",
+         url="Companies · Price lists · Net terms", cat="B2B", platform="4–10 weeks", accent="#F4A259",
+         desc=["Trade storefronts with catalogues, volume pricing,",
+               "quick order and ERP inventory sync."],
+         pills=["Price lists", "Quick order"]),
+    dict(slug="speed", anchor="performance-optimization", name="Speed & Core Web Vitals",
+         url="LCP · CLS · INP · Liquid profiling", cat="PERFORMANCE", platform="1–3 weeks", accent="#7FD1C7",
+         desc=["Lean Liquid, script and app clean-up and image",
+               "pipelines, measured against real field data."],
+         pills=["97/100 PageSpeed", "65% faster pages"]),
+    dict(slug="cro", anchor="conversion-optimization", name="Conversion Optimisation",
+         url="UX audits · A/B tests · GA4", cat="CRO", platform="2–6 weeks", accent="#F4A259",
+         desc=["Data-led product page, cart and checkout work that",
+               "turns existing traffic into more revenue."],
+         pills=["+42% avg conversion", "+38% repeat buyers"]),
 ]
 
 EXPERIENCE = [
@@ -272,7 +293,7 @@ def project(p, idx):
         body += (f'<g class="up" style="animation-delay:{.35 + i*.08:.2f}s"><rect x="{x}" y="232" width="{w}" height="34" rx="17" fill="{GREEN}" fill-opacity=".10" stroke="{GREEN}" stroke-opacity=".40"/>'
                  f'<text x="{x+w/2}" y="254" font-size="14" font-weight="650" fill="{LIME}" text-anchor="middle">{e(pill)}</text></g>')
         x += w + 10
-    body += f'<text class="up" style="animation-delay:.45s" x="566" y="254" font-size="13.5" font-weight="600" fill="{DIM}" text-anchor="end">{e(p["platform"])}</text>'
+    body += f'<text class="up" style="animation-delay:.45s" x="566" y="254" font-size="13.5" font-weight="600" fill="{DIM}" text-anchor="end">⏱ {e(p["platform"])}</text>'
     return svg(W, H, body, DRIFT, defs, f'{p["name"]} — {p["platform"]} — {p["url"]}')
 
 # ---------------------------------------------------------------- experience
@@ -400,6 +421,93 @@ def cta():
     return svg(W, H, body, style, defs, "Have a Shopify project in mind? Free shop analysis — hello@chanakalahiru.com")
 
 
+# ---------------------------------------------------------------- how I work
+
+PROCESS = [
+    ("Discovery", "Goals, audit & KPIs", ["Store & code audit", "Goals and KPIs agreed", "Free Loom walkthrough"]),
+    ("Planning", "Roadmap & estimate", ["Architecture plan", "Fixed scope, time, price", "Clear milestones"]),
+    ("Design", "UX built to convert", ["Wireframes & UI", "Mobile-first flows", "Brand-matched sections"]),
+    ("Development", "Clean, versioned build", ["Git-based workflow", "Preview themes to review", "QA & Core Web Vitals"]),
+    ("Launch & Care", "Go live, then grow", ["Cut-over checklist", "Training & docs", "30-day launch support"]),
+]
+
+PROMISES = ["Reply within 24 hours", "Weekly progress updates", "Preview before publish",
+            "Git-versioned code", "Docs & handover"]
+
+ENGAGE = [
+    ("Fixed-scope project", "Scope, timeline and price", "New stores · migrations · apps", GREEN,
+     "agreed upfront."),
+    ("Monthly care plan", "Senior dev hours each month for fixes,", "Ongoing improvements", "#7FD1C7",
+     "features and monitoring."),
+    ("Dedicated developer", "Part- or full-time, inside your tools", "Agencies · in-house teams", "#6FA8FF",
+     "and stand-ups."),
+    ("Architecture & consulting", "Audits, solution design, code reviews", "Enterprise · re-platforms", "#C9A0F2",
+     "and technical leadership."),
+]
+
+
+def process():
+    W, H = 1200, 470
+    defs, body = frame(W, H, 26, (600, 0, 520, GREEN, .16), "w")
+    defs += (f'<linearGradient id="track" gradientUnits="userSpaceOnUse" x1="136" x2="1064" y1="0" y2="0"><stop offset="0" stop-color="{GREEN_D}"/>'
+             f'<stop offset="1" stop-color="{LIME}"/></linearGradient>')
+    body += f'<text x="48" y="58" font-size="12.5" font-weight="700" letter-spacing="3" fill="{GREEN}">THE PROCESS</text>'
+    body += f'<text x="48" y="94" font-size="28" font-weight="800" letter-spacing="-.6" fill="{TEXT}">From first call to a store that keeps growing</text>'
+    n, x0, x1, ly = len(PROCESS), 136, 1064, 150
+    step = (x1 - x0) / (n - 1)
+    body += f'<path d="M{x0} {ly}H{x1}" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="3" stroke-linecap="round"/>'
+    body += f'<path class="track" d="M{x0} {ly}H{x1}" stroke="url(#track)" stroke-width="3" stroke-linecap="round"/>'
+    body += f'<circle class="runner" cx="{x0}" cy="{ly}" r="6" fill="{LIME}"/>'
+    for i, (title, sub, items) in enumerate(PROCESS):
+        cx = x0 + i * step
+        body += (f'<circle cx="{cx}" cy="{ly}" r="24" fill="{BG}" stroke="{GREEN}" stroke-width="2"/>'
+                 f'<text class="mono" x="{cx}" y="{ly+5}" font-size="14" font-weight="700" fill="{LIME}" text-anchor="middle">0{i+1}</text>')
+        cw = 218
+        bx = cx - cw / 2
+        body += (f'<rect x="{bx}" y="{ly+46}" width="{cw}" height="170" rx="16" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".08"/>'
+                 f'<text x="{cx}" y="{ly+80}" font-size="18" font-weight="750" fill="{TEXT}" text-anchor="middle">{e(title)}</text>'
+                 f'<text x="{cx}" y="{ly+102}" font-size="13" fill="{GREEN}" text-anchor="middle">{e(sub)}</text>')
+        for j, it in enumerate(items):
+            yy = ly + 136 + j * 26
+            body += (f'<path d="M{bx+20} {yy-4}l4 4 8-8" stroke="{GREEN}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+                     f'<text x="{bx+40}" y="{yy}" font-size="13" fill="{MUTED}">{e(it)}</text>')
+    # promises row
+    y = 412
+    total = sum(chip_w(t, 13.5, 40) for t in PROMISES) + 10 * (len(PROMISES) - 1)
+    x = (W - total) / 2
+    for t in PROMISES:
+        w = chip_w(t, 13.5, 40)
+        body += (f'<rect x="{x}" y="{y}" width="{w}" height="32" rx="16" fill="{GREEN}" fill-opacity=".07" stroke="{GREEN}" stroke-opacity=".3"/>'
+                 f'<circle cx="{x+17}" cy="{y+16}" r="3.5" fill="{GREEN}"/>'
+                 f'<text x="{x+28}" y="{y+21}" font-size="13.5" font-weight="550" fill="{TEXT}">{e(t)}</text>')
+        x += w + 10
+    style = (DRIFT +
+             f".track{{stroke-dasharray:{x1-x0};stroke-dashoffset:{x1-x0};animation:draw 2.4s cubic-bezier(.4,0,.2,1) .3s forwards}}"
+             "@keyframes draw{to{stroke-dashoffset:0}}"
+             f".runner{{animation:run 4.5s cubic-bezier(.45,0,.55,1) infinite}}"
+             f"@keyframes run{{0%{{transform:translateX(0);opacity:0}}8%{{opacity:1}}92%{{opacity:1}}100%{{transform:translateX({x1-x0}px);opacity:0}}}}")
+    return svg(W, H, body, style, defs, "Process: " + " → ".join(p[0] for p in PROCESS))
+
+
+def engagement():
+    W, H, gap = 1200, 196, 20
+    tw = (W - 3 * gap) / 4
+    body = ""
+    for i, item in enumerate(ENGAGE):
+        title, l1, best, col = item[:4]
+        l2 = item[4] if len(item) > 4 else ""
+        x = i * (tw + gap)
+        body += (f'<rect x="{x+.5}" y=".5" width="{tw-1}" height="{H-1}" rx="20" fill="{BG}" stroke="{LINE}"/>'
+                 f'<rect x="{x+54}" y="37" width="28" height="3" rx="1.5" fill="{col}"/>'
+                 f'<text class="mono" x="{x+24}" y="44" font-size="12" font-weight="700" fill="{col}">0{i+1}</text>'
+                 f'<text x="{x+24}" y="76" font-size="18" font-weight="750" fill="{TEXT}">{e(title)}</text>'
+                 f'<text x="{x+24}" y="104" font-size="13.5" fill="{MUTED}">{e(l1)}</text>'
+                 f'<text x="{x+24}" y="124" font-size="13.5" fill="{MUTED}">{e(l2)}</text>'
+                 f'<text x="{x+24}" y="160" font-size="11" font-weight="700" letter-spacing="1.8" fill="{DIM}">BEST FOR</text>'
+                 f'<text x="{x+24}" y="180" font-size="13.5" font-weight="600" fill="{col}">{e(best)}</text>')
+    return svg(W, H, body, "", "", "Engagement models: " + ", ".join(e_[0] for e_ in ENGAGE))
+
+
 # ---------------------------------------------------------------- write
 files = {
     "header.svg": header(),
@@ -408,6 +516,8 @@ files = {
     "stack.svg": stack(),
     "integrations.svg": clients(),
     "cta.svg": cta(),
+    "process.svg": process(),
+    "engagement.svg": engagement(),
 }
 for i, p in enumerate(PROJECTS):
     files[f"card-{p['slug']}.svg"] = project(p, i)

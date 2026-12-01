@@ -1,4 +1,4 @@
-name: Profile 3D contributions
+name: Contribution graph
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["profile-3d-contrib/**"]
+    paths: ["scripts/contributions.py", ".github/workflows/contributions.yml"]
 
 permissions:
   contents: write
@@ -16,18 +16,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Draw contribution graph from real GitHub data
         env:
-          # Add a classic token (scope: read:user) as the repo secret PROFILE_TOKEN
-          # so private-repo contributions are counted too. Falls back to public only.
+          # Optional: add a classic token (scope read:user) as repo secret PROFILE_TOKEN
+          # so private-repo contributions are counted, same as your profile graph.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-
+        run: python3 scripts/contributions.py
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-3d-contrib
-          git commit -m "Update 3D contribution calendar" || exit 0
+          git add assets/contributions.svg
+          git commit -m "Update contribution graph" || exit 0
           git push
