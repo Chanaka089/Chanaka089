@@ -1,21 +1,10 @@
 #!/usr/bin/env python3
-"""
-Draws assets/contributions.svg from your REAL GitHub contribution calendar
-(same data and colours as the graph on your profile page).
-
-Runs daily in GitHub Actions (.github/workflows/contributions.yml).
-Needs a token in GITHUB_TOKEN. With a personal token (secret PROFILE_TOKEN,
-scope read:user) your private-repo contributions are counted too, exactly
-like your profile graph when "Private contributions" is switched on.
-
-Local preview with made-up data (never committed):  python3 scripts/contributions.py --demo /tmp/demo.svg
-"""
 import json, os, sys, random, datetime as dt, urllib.request
 from html import escape
 from pathlib import Path
 
 USER = os.environ.get("USERNAME", "Chanaka089")
-OUT = Path(__file__).resolve().parent.parent / "assets" / "contributions.svg"
+OUT = Path(__file__).resolve().parents[2] / "assets" / "contributions.svg"
 
 BG, LINE, TEXT, MUTED, DIM, GREEN, LIME = "#050607", "#1B241D", "#F2F5EF", "#8C978E", "#5A665D", "#95BF47", "#D4F28B"
 # GitHub's own dark-mode contribution colours

@@ -2,11 +2,11 @@ name: Contribution graph
 
 on:
   schedule:
-    - cron: "30 18 * * *" # daily, 00:00 Sri Lanka time
+    - cron: "30 18 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/contributions.py", ".github/workflows/contributions.yml"]
+    paths: [".github/scripts/contributions.py", ".github/workflows/contributions.yml"]
 
 permissions:
   contents: write
@@ -18,11 +18,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Draw contribution graph from real GitHub data
         env:
-          # Optional: add a classic token (scope read:user) as repo secret PROFILE_TOKEN
-          # so private-repo contributions are counted, same as your profile graph.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-        run: python3 scripts/contributions.py
+        run: python3 .github/scripts/contributions.py
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"

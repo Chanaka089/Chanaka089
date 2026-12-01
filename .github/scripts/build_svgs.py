@@ -1,14 +1,8 @@
 #!/usr/bin/env python3
-"""
-Generates every SVG in /assets for the GitHub profile README.
-
-Edit the DATA section below (stats, projects, experience, clients...)
-and run:   python3 scripts/build_svgs.py
-"""
 from pathlib import Path
 from html import escape
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets"
 OUT.mkdir(exist_ok=True)
 

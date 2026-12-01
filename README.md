@@ -20,16 +20,6 @@
 
 I'm a **Senior Shopify Plus developer and Shopify Partner** from Colombo, Sri Lanka, working remotely with brands worldwide. I build custom themes, Shopify Functions, checkout extensions, custom apps and headless storefronts, and I care about the numbers that matter to merchants: **speed, conversion and revenue**.
 
-```ts
-const chanaka = {
-  role:       "Senior Shopify Plus Developer · Shopify Partner",
-  workingWith:["Enterprise Shopify Plus retailers", "E-commerce groups", "Agencies & studios"],
-  speciality: ["Liquid & OS 2.0", "Shopify Functions", "Checkout Extensibility", "Hydrogen", "Custom Apps"],
-  results:    { avgConversionLift: "+42%", pageSpeed: "97/100", customFeaturesBuilt: "200+" },
-  responds:   "within 24 hours",
-  timezone:   "GMT+5:30 · overlaps AU & EU business hours",
-};
-```
 
 <br/>
 
